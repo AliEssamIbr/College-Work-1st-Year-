@@ -1,0 +1,21 @@
+# big or generated data (anyone can recreate it with the scripts)
+data/
+results/
+results_*/
+ibm/results_*/
+ibm/sample/
+*.csv
+!legacy/sample_transactions.csv
+
+# IBM dataset files (several GB)
+HI-*.csv
+LI-*.csv
+*_Patterns.txt
+*_accts.csv
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+model.pkl
